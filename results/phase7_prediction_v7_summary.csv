@@ -1,0 +1,2 @@
+model,description,tp,fp,tn,fn,precision,recall,accuracy,f1,n_samples
+prediction_v7,"v5 rule with topology-specific gradient branch: chain pass-through, ring-one neutral+positive channel, ring-two mixed-sign gradient",3,0,19,0,1.0,1.0,1.0,1.0,22

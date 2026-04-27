@@ -1,0 +1,2 @@
+rule,tp,fp,tn,fn,precision,recall,accuracy,f1
+"largest_component_size in [3,4] AND delta_zero_eigenvalue_multiplicity == 2 AND 1.85 <= after_spectral_entropy <= 2.20",3,6,11,0,0.3333333333333333,1.0,0.7,0.5

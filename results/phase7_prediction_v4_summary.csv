@@ -1,0 +1,2 @@
+model,description,tp,fp,tn,fn,precision,recall,accuracy,f1,threshold,n_samples
+prediction_v4,local extremal geometry + topology-specific local filter,3,3,16,0,0.5,1.0,0.8636363636363636,0.6666666666666666,0.2,22

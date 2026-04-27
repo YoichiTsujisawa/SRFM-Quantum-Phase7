@@ -1,0 +1,2 @@
+model,description,tp,fp,tn,fn,precision,recall,accuracy,f1,n_samples
+prediction_v5,v4 local geometry rule AND probe_cut_weight_mean_gap > 0,3,1,18,0,0.75,1.0,0.9545454545454546,0.8571428571428571,22

@@ -1,0 +1,482 @@
+[
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "chain8_endpoint",
+    "validation_sample_id": "val_probe_e2_e4",
+    "cut_edges": [],
+    "probe_edges": [
+      "e2",
+      "e4"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 2,
+    "component_sizes": "[3, 3, 2]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.6666666666666666,
+    "after_spectral_entropy": 2.170950594447455,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "chain8_endpoint",
+    "validation_sample_id": "val_probe_e1_e3",
+    "cut_edges": [],
+    "probe_edges": [
+      "e1",
+      "e3"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 2,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "chain8_endpoint",
+    "validation_sample_id": "val_probe_e3_e5",
+    "cut_edges": [],
+    "probe_edges": [
+      "e3",
+      "e5"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 2,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e0_probe_e2_e6",
+    "cut_edges": [
+      "e0"
+    ],
+    "probe_edges": [
+      "e2",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 4,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e1_probe_e3_e7",
+    "cut_edges": [
+      "e1"
+    ],
+    "probe_edges": [
+      "e3",
+      "e7"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 4,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e2_probe_e0_e4",
+    "cut_edges": [
+      "e2"
+    ],
+    "probe_edges": [
+      "e0",
+      "e4"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 4,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e3_probe_e1_e5",
+    "cut_edges": [
+      "e3"
+    ],
+    "probe_edges": [
+      "e1",
+      "e5"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 4,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e4_probe_e2_e6",
+    "cut_edges": [
+      "e4"
+    ],
+    "probe_edges": [
+      "e2",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 4,
+    "component_sizes": "[4, 2, 2]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.5,
+    "after_spectral_entropy": 2.162278509557292,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e1_probe_e3_e6",
+    "cut_edges": [
+      "e0",
+      "e1"
+    ],
+    "probe_edges": [
+      "e3",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 3,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e2_probe_e3_e6",
+    "cut_edges": [
+      "e0",
+      "e2"
+    ],
+    "probe_edges": [
+      "e3",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 3,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e2_probe_e4_e7",
+    "cut_edges": [
+      "e0",
+      "e2"
+    ],
+    "probe_edges": [
+      "e4",
+      "e7"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 3,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e3_probe_e1_e6",
+    "cut_edges": [
+      "e0",
+      "e3"
+    ],
+    "probe_edges": [
+      "e1",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 3,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e3_probe_e2_e5",
+    "cut_edges": [
+      "e0",
+      "e3"
+    ],
+    "probe_edges": [
+      "e2",
+      "e5"
+    ],
+    "predicted_explosive_v3_fixed": true,
+    "validation_role": "positive_control_explosive_expected",
+    "expected_category": "explosive_expected",
+    "probe_pair_distance": 3,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": true
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "chain8_endpoint",
+    "validation_sample_id": "val_probe_e2_e3",
+    "cut_edges": [],
+    "probe_edges": [
+      "e2",
+      "e3"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[4, 3, 1]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.25,
+    "after_spectral_entropy": 2.0867897593409444,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "chain8_endpoint",
+    "validation_sample_id": "val_probe_e3_e4",
+    "cut_edges": [],
+    "probe_edges": [
+      "e3",
+      "e4"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[4, 3, 1]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.25,
+    "after_spectral_entropy": 2.0867897593409444,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "chain8_endpoint",
+    "validation_sample_id": "val_probe_e1_e2",
+    "cut_edges": [],
+    "probe_edges": [
+      "e1",
+      "e2"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[5, 2, 1]",
+    "largest_component_size": 5,
+    "component_balance_score": 0.2,
+    "after_spectral_entropy": 2.075734437646029,
+    "spectral_component_basin": false,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e1_probe_e5_e6",
+    "cut_edges": [
+      "e1"
+    ],
+    "probe_edges": [
+      "e5",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[4, 3, 1]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.25,
+    "after_spectral_entropy": 2.086789759340945,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e2_probe_e5_e6",
+    "cut_edges": [
+      "e2"
+    ],
+    "probe_edges": [
+      "e5",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[4, 3, 1]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.25,
+    "after_spectral_entropy": 2.086789759340945,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_one_edge_removed",
+    "validation_sample_id": "val_cut_e0_probe_e3_e4",
+    "cut_edges": [
+      "e0"
+    ],
+    "probe_edges": [
+      "e3",
+      "e4"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[4, 3, 1]",
+    "largest_component_size": 4,
+    "component_balance_score": 0.25,
+    "after_spectral_entropy": 2.0867897593409444,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e2_probe_e4_e5",
+    "cut_edges": [
+      "e0",
+      "e2"
+    ],
+    "probe_edges": [
+      "e4",
+      "e5"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e2_probe_e5_e6",
+    "cut_edges": [
+      "e0",
+      "e2"
+    ],
+    "probe_edges": [
+      "e5",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  },
+  {
+    "phase": "phase7_e_out_of_sample_validation",
+    "topology_id": "ring8_two_edges_removed",
+    "validation_sample_id": "val_cut_e0_e3_probe_e5_e6",
+    "cut_edges": [
+      "e0",
+      "e3"
+    ],
+    "probe_edges": [
+      "e5",
+      "e6"
+    ],
+    "predicted_explosive_v3_fixed": false,
+    "validation_role": "negative_control_non_explosive_expected",
+    "expected_category": "non_explosive_expected",
+    "probe_pair_distance": 1,
+    "component_sizes": "[3, 2, 2, 1]",
+    "largest_component_size": 3,
+    "component_balance_score": 0.3333333333333333,
+    "after_spectral_entropy": 1.905639062223796,
+    "spectral_component_basin": true,
+    "topology_conditioned_probe_match": false
+  }
+]

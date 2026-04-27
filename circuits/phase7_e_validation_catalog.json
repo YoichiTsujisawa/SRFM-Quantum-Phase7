@@ -1,0 +1,3688 @@
+{
+  "project": "SRFM Quantum Phase 7",
+  "phase": "Phase7-E",
+  "title": "Out-of-Sample Validation Catalog",
+  "description": "Phase7-E validates the fixed v3 explosive-response prediction rule using new validation samples not used during rule discovery.",
+  "entries": [
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e2_e4_baseline",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e2_e4",
+      "validation_sample_id": "val_probe_e2_e4",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e2_e4_k2_e2_e4",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e2_e4",
+      "validation_sample_id": "val_probe_e2_e4",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e2",
+          "e4"
+        ],
+        "dropped_edge_qubits": [
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e1_e3_baseline",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e1_e3",
+      "validation_sample_id": "val_probe_e1_e3",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e1_e3_k2_e1_e3",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e1_e3",
+      "validation_sample_id": "val_probe_e1_e3",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e1",
+          "e3"
+        ],
+        "dropped_edge_qubits": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e3_e5_baseline",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e3_e5",
+      "validation_sample_id": "val_probe_e3_e5",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e3_e5_k2_e3_e5",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e3_e5",
+      "validation_sample_id": "val_probe_e3_e5",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e3",
+          "e5"
+        ],
+        "dropped_edge_qubits": [
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e0_probe_e2_e6_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e0_probe_e2_e6",
+      "validation_sample_id": "val_cut_e0_probe_e2_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e0_probe_e2_e6_k2_e2_e6",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e0_probe_e2_e6",
+      "validation_sample_id": "val_cut_e0_probe_e2_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e2",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e1_probe_e3_e7_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e1_probe_e3_e7",
+      "validation_sample_id": "val_cut_e1_probe_e3_e7",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e1_probe_e3_e7_k2_e3_e7",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e1_probe_e3_e7",
+      "validation_sample_id": "val_cut_e1_probe_e3_e7",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e3",
+          "e7"
+        ],
+        "dropped_edge_qubits": [
+          [
+            3,
+            4
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e2_probe_e0_e4_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e2_probe_e0_e4",
+      "validation_sample_id": "val_cut_e2_probe_e0_e4",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e2_probe_e0_e4_k2_e0_e4",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e2_probe_e0_e4",
+      "validation_sample_id": "val_cut_e2_probe_e0_e4",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e0",
+          "e4"
+        ],
+        "dropped_edge_qubits": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e3_probe_e1_e5_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e3_probe_e1_e5",
+      "validation_sample_id": "val_cut_e3_probe_e1_e5",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e3_probe_e1_e5_k2_e1_e5",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e3_probe_e1_e5",
+      "validation_sample_id": "val_cut_e3_probe_e1_e5",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e1",
+          "e5"
+        ],
+        "dropped_edge_qubits": [
+          [
+            1,
+            2
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e4_probe_e2_e6_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e4_probe_e2_e6",
+      "validation_sample_id": "val_cut_e4_probe_e2_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e4_probe_e2_e6_k2_e2_e6",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e4_probe_e2_e6",
+      "validation_sample_id": "val_cut_e4_probe_e2_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e2",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e1_probe_e3_e6_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e1_probe_e3_e6",
+      "validation_sample_id": "val_cut_e0_e1_probe_e3_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e1_probe_e3_e6_k2_e3_e6",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e1_probe_e3_e6",
+      "validation_sample_id": "val_cut_e0_e1_probe_e3_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e3",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e3_e6_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e3_e6",
+      "validation_sample_id": "val_cut_e0_e2_probe_e3_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e3_e6_k2_e3_e6",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e3_e6",
+      "validation_sample_id": "val_cut_e0_e2_probe_e3_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e3",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e4_e7_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e4_e7",
+      "validation_sample_id": "val_cut_e0_e2_probe_e4_e7",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e4_e7_k2_e4_e7",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e4_e7",
+      "validation_sample_id": "val_cut_e0_e2_probe_e4_e7",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e4",
+          "e7"
+        ],
+        "dropped_edge_qubits": [
+          [
+            4,
+            5
+          ],
+          [
+            7,
+            0
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e3_probe_e1_e6_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e3_probe_e1_e6",
+      "validation_sample_id": "val_cut_e0_e3_probe_e1_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e3_probe_e1_e6_k2_e1_e6",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e3_probe_e1_e6",
+      "validation_sample_id": "val_cut_e0_e3_probe_e1_e6",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e1",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            1,
+            2
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e3_probe_e2_e5_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e3_probe_e2_e5",
+      "validation_sample_id": "val_cut_e0_e3_probe_e2_e5",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e3_probe_e2_e5_k2_e2_e5",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e3_probe_e2_e5",
+      "validation_sample_id": "val_cut_e0_e3_probe_e2_e5",
+      "validation_role": "positive_control_explosive_expected",
+      "predicted_explosive_v3_fixed": true,
+      "expected_category": "explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e2",
+          "e5"
+        ],
+        "dropped_edge_qubits": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e2_e3_baseline",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e2_e3",
+      "validation_sample_id": "val_probe_e2_e3",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e2_e3_k2_e2_e3",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e2_e3",
+      "validation_sample_id": "val_probe_e2_e3",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e2",
+          "e3"
+        ],
+        "dropped_edge_qubits": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e3_e4_baseline",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e3_e4",
+      "validation_sample_id": "val_probe_e3_e4",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e3_e4_k2_e3_e4",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e3_e4",
+      "validation_sample_id": "val_probe_e3_e4",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e3",
+          "e4"
+        ],
+        "dropped_edge_qubits": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e1_e2_baseline",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e1_e2",
+      "validation_sample_id": "val_probe_e1_e2",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_chain8_endpoint_val_probe_e1_e2_k2_e1_e2",
+      "topology_id": "chain8_endpoint",
+      "topology_class": "path",
+      "interpolation_index": 4,
+      "interpolation_label": "chain8_endpoint",
+      "sample_id": "val_probe_e1_e2",
+      "validation_sample_id": "val_probe_e1_e2",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e1",
+          "e2"
+        ],
+        "dropped_edge_qubits": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ]
+      },
+      "rx_ratio": 0.5,
+      "ry_ratio": 0.5,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e1_probe_e5_e6_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e1_probe_e5_e6",
+      "validation_sample_id": "val_cut_e1_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e1_probe_e5_e6_k2_e5_e6",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e1_probe_e5_e6",
+      "validation_sample_id": "val_cut_e1_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e5",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e2_probe_e5_e6_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e2_probe_e5_e6",
+      "validation_sample_id": "val_cut_e2_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e2_probe_e5_e6_k2_e5_e6",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e2_probe_e5_e6",
+      "validation_sample_id": "val_cut_e2_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e5",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e0": [
+          0,
+          1
+        ],
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e0_probe_e3_e4_baseline",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e0_probe_e3_e4",
+      "validation_sample_id": "val_cut_e0_probe_e3_e4",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_one_edge_removed_val_cut_e0_probe_e3_e4_k2_e3_e4",
+      "topology_id": "ring8_one_edge_removed",
+      "topology_class": "broken_cycle_one_cut",
+      "interpolation_index": 1,
+      "interpolation_label": "ring8_one_edge_removed",
+      "sample_id": "val_cut_e0_probe_e3_e4",
+      "validation_sample_id": "val_cut_e0_probe_e3_e4",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e3",
+          "e4"
+        ],
+        "dropped_edge_qubits": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e4_e5_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e4_e5",
+      "validation_sample_id": "val_cut_e0_e2_probe_e4_e5",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e4_e5_k2_e4_e5",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e4_e5",
+      "validation_sample_id": "val_cut_e0_e2_probe_e4_e5",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e4",
+          "e5"
+        ],
+        "dropped_edge_qubits": [
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e5_e6_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e5_e6",
+      "validation_sample_id": "val_cut_e0_e2_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e2_probe_e5_e6_k2_e5_e6",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e2_probe_e5_e6",
+      "validation_sample_id": "val_cut_e0_e2_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e5",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e3": [
+          3,
+          4
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e3_probe_e5_e6_baseline",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e3_probe_e5_e6",
+      "validation_sample_id": "val_cut_e0_e3_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "baseline",
+      "ablation": null,
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    },
+    {
+      "phase": "Phase7-E",
+      "test_target": "out_of_sample_validation",
+      "circuit_id": "phase7_e_ring8_two_edges_removed_val_cut_e0_e3_probe_e5_e6_k2_e5_e6",
+      "topology_id": "ring8_two_edges_removed",
+      "topology_class": "broken_cycle_two_cuts",
+      "interpolation_index": 2,
+      "interpolation_label": "ring8_two_edges_removed",
+      "sample_id": "val_cut_e0_e3_probe_e5_e6",
+      "validation_sample_id": "val_cut_e0_e3_probe_e5_e6",
+      "validation_role": "negative_control_non_explosive_expected",
+      "predicted_explosive_v3_fixed": false,
+      "expected_category": "non_explosive_expected",
+      "n_qubits": 8,
+      "kind": "multi_ablation",
+      "ablation": {
+        "type": "multi_edge_drop",
+        "perturbation_order": 2,
+        "dropped_edges": [
+          "e5",
+          "e6"
+        ],
+        "dropped_edge_qubits": [
+          [
+            5,
+            6
+          ],
+          [
+            6,
+            7
+          ]
+        ]
+      },
+      "rx_ratio": 0.62,
+      "ry_ratio": 0.38,
+      "edge_definition": {
+        "e1": [
+          1,
+          2
+        ],
+        "e2": [
+          2,
+          3
+        ],
+        "e4": [
+          4,
+          5
+        ],
+        "e5": [
+          5,
+          6
+        ],
+        "e6": [
+          6,
+          7
+        ],
+        "e7": [
+          7,
+          0
+        ]
+      },
+      "profile_weights": [
+        1.0,
+        0.85,
+        0.7,
+        0.6,
+        0.6,
+        0.7,
+        0.85,
+        1.0
+      ],
+      "layer_scales": {
+        "layer_A_rx": 1.0,
+        "layer_A_ry": 1.0,
+        "layer_B_rx": 0.85,
+        "layer_B_ry": 0.85
+      },
+      "measurement_basis": "X",
+      "shots": 4096,
+      "seed": 42,
+      "noise_scale": 1.0,
+      "target_bitstring": "11111111",
+      "notes": {
+        "initial_h_gate": false,
+        "source": "phase7_e_validation_specs.json",
+        "v3_rule_status": "fixed_before_measurement",
+        "purpose": "Out-of-sample validation of Phase7 v3 explosive response prediction rule."
+      }
+    }
+  ],
+  "global_settings": {
+    "n_qubits": 8,
+    "shots": 4096,
+    "seed": 42,
+    "basis": "X",
+    "noise_scale": 1.0,
+    "profile_weights_8": [
+      1.0,
+      0.85,
+      0.7,
+      0.6,
+      0.6,
+      0.7,
+      0.85,
+      1.0
+    ],
+    "layer_A_scale": 1.0,
+    "layer_B_scale": 0.85,
+    "initial_h_gate": false
+  },
+  "validation_design": {
+    "n_validation_samples": 22,
+    "paired_baseline_and_probe": true,
+    "n_total_specs": 44,
+    "v3_rule_fixed_before_measurement": true
+  }
+}

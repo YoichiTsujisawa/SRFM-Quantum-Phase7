@@ -1,0 +1,2 @@
+model,description,tp,fp,tn,fn,precision,recall,accuracy,f1,n_samples
+prediction_v6,v5 rule AND mixed-sign cut-to-probe profile gradient,2,0,19,1,1.0,0.6666666666666666,0.9545454545454546,0.8,22

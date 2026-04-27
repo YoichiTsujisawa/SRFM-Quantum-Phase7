@@ -1,0 +1,2 @@
+tp,fp,tn,fn,precision,recall,accuracy,f1,threshold,n_samples
+2,11,8,1,0.15384615384615385,0.6666666666666666,0.45454545454545453,0.25,0.2,22
